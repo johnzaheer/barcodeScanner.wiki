@@ -6,6 +6,8 @@ if not found you can insert
 
 if found you can update
 
+successfully ran from Docker Desktop container of image:mcr.microsoft.com/mssql/server tag:2019-latest 
+
 # to get this to work...
 
 ## [execution version]
