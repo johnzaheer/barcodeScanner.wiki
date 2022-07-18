@@ -1,7 +1,9 @@
 # details
 tkinter GUI barcode scanner that reads from a web cam
 it can be used to read multiple barcodes on capture and pulls information from database.
+
 if not found you can insert
+
 if found you can update
 
 # to get this to work...
